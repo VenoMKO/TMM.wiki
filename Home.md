@@ -9,3 +9,6 @@
 
 * **TMM shows an error saying Mod conflict!**
 * * The mod you are trying to install is not compatible with one of your existing mods.
+
+* **Mods stopped working after Tera update**
+* * Start the TMM it should ask you if you want to apply your mods to the new `CompositePackageMapper.dat` file.
