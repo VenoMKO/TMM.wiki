@@ -12,3 +12,7 @@
 
 * **Mods stopped working after Tera update**
 * * Start the TMM it should ask you if you want to apply your mods to the new `CompositePackageMapper.dat` file.
+
+* **The mod won't affect the game**
+* * Try to click **Restore original .dat** and reapply the mod using the checkbox in the table.
+* * Check if the mod was made for your region.
