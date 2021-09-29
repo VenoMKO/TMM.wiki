@@ -1,5 +1,7 @@
 > TMM supports **64-bit clients**. It won't install old 32-bit mods!
 
+> TMM is necessary for composite mods only. Simple mods like `TexturedFonts.gpk` can be installed the old way by copying the GPK to the `_Mods` folder.
+
 1. Close Tera(if it's running)
 2. Start TMM.exe
 3. Press the **Add** button
